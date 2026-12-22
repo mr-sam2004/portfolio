@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowUp, ArrowUpRight, Check, Copy, Download } from 'lucide-react';
 import { PROFILE } from '../../data/profile';
 import { Magnetic } from '../motion/Magnetic';
+import { BrandLogo } from '../BrandLogo';
 import { useLenisScroll } from '../../context/LenisContext';
 
 export function Footer() {
@@ -47,6 +48,12 @@ export function Footer() {
       <div className="relative mx-auto max-w-[1380px] px-5 pb-8 pt-14 sm:px-8 lg:px-12 lg:pt-16">
         <div className="flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
           <div>
+            <div className="mb-3 flex items-center gap-2.5">
+              <BrandLogo size={28} />
+              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#9a988f]">
+                {PROFILE.fullName}
+              </span>
+            </div>
             <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-[#9a988f]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#ff4d1c]" />
               Have a project or role in mind?

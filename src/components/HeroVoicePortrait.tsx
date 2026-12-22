@@ -131,7 +131,7 @@ export function HeroVoicePortrait({ portraitScale }: HeroVoicePortraitProps) {
   const progress = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
 
   return (
-    <div className="relative mx-auto w-full max-w-[340px] sm:max-w-[380px] lg:ml-auto lg:mr-0 lg:max-w-[440px]">
+    <div className="relative mx-auto w-full max-w-[330px] sm:max-w-[360px] lg:ml-auto lg:mr-0 lg:max-w-[400px]">
       <audio ref={audioRef} src="/intro.mp3" preload="metadata" />
 
       {/* Living animated studio rim light reactive to voice playback */}
@@ -159,7 +159,7 @@ export function HeroVoicePortrait({ portraitScale }: HeroVoicePortraitProps) {
 
       {/* Portrait container: 3D tilt only on visual image, flat z-30 layer for controls */}
       <div className="relative aspect-[3/4] w-full">
-        <TiltStage maxTilt={5.5} className="h-full w-full">
+        <TiltStage maxTilt={4.5} className="h-full w-full">
           <div
             className={`relative h-full w-full overflow-hidden rounded-2xl bg-[#0b0b0c] transition-shadow duration-500 ${
               playing

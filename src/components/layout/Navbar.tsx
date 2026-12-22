@@ -4,6 +4,7 @@ import { motion, useScroll, useSpring, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight, Download, Menu, X } from 'lucide-react';
 import { PROFILE } from '../../data/profile';
 import { Magnetic } from '../motion/Magnetic';
+import { BrandLogo } from '../BrandLogo';
 
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
@@ -77,9 +78,10 @@ export function Navbar() {
               className="group flex items-center gap-2.5 text-[#ebe9e1]"
               aria-label="Sam Prakash S home"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-full border border-hairline-strong font-mono text-[11px] font-medium tracking-wider transition-colors group-hover:border-[#ff4d1c] group-hover:bg-[#ff4d1c] group-hover:text-[#0b0b0c]">
-                {PROFILE.monogram}
-              </span>
+              <BrandLogo
+                size={34}
+                className="shadow-[0_0_20px_-8px_rgba(255,77,28,0.55)] transition-transform duration-300 group-hover:scale-105"
+              />
               <span className="hidden text-sm font-medium tracking-[-0.01em] sm:inline">
                 {PROFILE.fullName}
               </span>

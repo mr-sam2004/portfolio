@@ -30,8 +30,8 @@ export function Home() {
     offset: ['start start', 'end start'],
   });
 
-  const portraitY = useTransform(heroProgress, [0, 1], [0, 68]);
-  const portraitScale = useTransform(heroProgress, [0, 1], [1, 1.06]);
+  const portraitY = useTransform(heroProgress, [0, 1], [0, -22]);
+  const portraitScale = useTransform(heroProgress, [0, 1], [1, 1.04]);
   const headlineY = useTransform(heroProgress, [0, 1], [0, -28]);
 
   const featuredProjects = PROJECTS.slice(0, 3);
@@ -66,7 +66,7 @@ export function Home() {
         </div>
 
         {/* Center Monumental Typography + Seamless Right Portrait */}
-        <div className="relative z-10 mx-auto my-auto grid w-full max-w-[1380px] grid-cols-1 items-center gap-8 py-4 lg:grid-cols-12 lg:gap-10">
+        <div className="relative z-10 mx-auto my-auto grid w-full max-w-[1380px] grid-cols-1 items-center gap-8 py-4 pb-6 lg:grid-cols-12 lg:gap-10">
           {/* Left column: Typography & CTAs */}
           <motion.div style={{ y: headlineY }} className="lg:col-span-7 xl:col-span-7">
             <p className="mb-4 font-mono text-xs tracking-[0.22em] text-[#ff4d1c]">
@@ -153,7 +153,7 @@ export function Home() {
         </div>
 
         {/* Bottom strip metrics + scroll cue */}
-        <div className="relative z-10 mx-auto flex w-full max-w-[1380px] flex-wrap items-end justify-between gap-6 border-t border-hairline pt-5">
+        <div className="relative z-20 mx-auto mt-4 flex w-full max-w-[1380px] flex-wrap items-end justify-between gap-6 border-t border-hairline bg-[#0b0b0c] pt-5">
           <div className="grid grid-cols-2 gap-x-10 gap-y-2 sm:flex sm:items-center sm:gap-12">
             {PROFILE.metrics.map((m) => (
               <div key={m.label}>
